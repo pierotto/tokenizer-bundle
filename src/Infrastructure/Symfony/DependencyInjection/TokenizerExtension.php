@@ -29,12 +29,9 @@ class TokenizerExtension extends Extension
             'RS256' => ['digest' => 'sha256', 'key_bit' => 2048, 'key_type' => \OPENSSL_KEYTYPE_RSA],
             'RS384' => ['digest' => 'sha384', 'key_bit' => 2048, 'key_type' => \OPENSSL_KEYTYPE_RSA],
             'RS512' => ['digest' => 'sha512', 'key_bit' => 4096, 'key_type' => \OPENSSL_KEYTYPE_RSA],
-            'HS256' => ['digest' => 'sha256', 'key_bit' => 384, 'key_type' => \OPENSSL_KEYTYPE_DH],
-            'HS384' => ['digest' => 'sha384', 'key_bit' => 384, 'key_type' => \OPENSSL_KEYTYPE_DH],
-            'HS512' => ['digest' => 'sha512', 'key_bit' => 512, 'key_type' => \OPENSSL_KEYTYPE_DH],
-            'ES256' => ['digest' => 'sha256', 'key_bit' => 384, 'key_type' => \OPENSSL_KEYTYPE_EC, 'curve' => 'secp256k1'],
-            'ES384' => ['digest' => 'sha384', 'key_bit' => 512, 'key_type' => \OPENSSL_KEYTYPE_EC, 'curve' => 'secp384r1'],
-            'ES512' => ['digest' => 'sha512', 'key_bit' => 1024, 'key_type' => \OPENSSL_KEYTYPE_EC, 'curve' => 'secp521r1'],
+            'ES256' => ['digest' => 'sha256', 'key_bit' => 256, 'key_type' => \OPENSSL_KEYTYPE_EC, 'curve' => 'prime256v1'],
+            'ES384' => ['digest' => 'sha384', 'key_bit' => 384, 'key_type' => \OPENSSL_KEYTYPE_EC, 'curve' => 'secp384r1'],
+            'ES512' => ['digest' => 'sha512', 'key_bit' => 521, 'key_type' => \OPENSSL_KEYTYPE_EC, 'curve' => 'secp521r1'],
         ];
 
         $container->setParameter('tokenizer_algorithms', $algorithms);
